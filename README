@@ -1,0 +1,2 @@
+libs:
+pip install numpy opencv-python PyQt5 PyQtWebEngine mediapipe
